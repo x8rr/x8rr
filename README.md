@@ -17,14 +17,16 @@ fullstack developer and web porter. i've probably helped with one of your favori
 - [chillzone](https://chillzone.dev)
 
 ## my apis/libs
-- [x8rr/webblox-built](https://github.com/x8rr/webblox-built)
-- [x8rr/webblox](https://github.com/x8rr/webblox)
-- [x8rr/manga](https://github.com/x8rr/manga)
-- [x8rr/movies](https://github.com/x8rr/movies)
-- [x8rr/music](https://github.com/x8rr/music)
-- [x8rr/stratus-api](https://github.com/x8rr/stratus-api)
-- [x8rr/sapphire](https://github.com/x8rr/sapphire)
-- [gmshelf](https://github.com/gmshelf)
+- [x8rr/goose.ai](https://github.com/x8rr/goose.ai) - free ai
+- [x8rr/webblox-built](https://github.com/x8rr/webblox-built) - roblox in the browser (built)
+- [x8rr/webblox](https://github.com/x8rr/webblox) - roblox in the browser (prompt)
+- [x8rr/stratus-api](https://github.com/x8rr/nimbus-api) - cloud gaming api
+- [x8rr/manga](https://github.com/x8rr/manga) - manga api
+- [x8rr/movies](https://github.com/x8rr/movies) - movies/tv/anime api
+- [x8rr/music](https://github.com/x8rr/music) - music api
+- [x8rr/stratus-api](https://github.com/x8rr/stratus-api) - cloud gaming api (deprecated)
+- [x8rr/sapphire](https://github.com/x8rr/sapphire) - extension library for scramjet
+- [gmshelf](https://github.com/gmshelf) - game dist
 
 ## my webports
 - [crashout crew](https://wasm.rip/files/cc/index.html)
