@@ -1,6 +1,8 @@
 # [x8r](https://x8r.dev)
 fullstack developer and web porter. i've probably helped with one of your favorite (unblocker) sites!
 
+# !! NEW REPO DROP !! [cherri-v3](https://github.com/x8rr/cherri-v3)
+
 ## projects i own/help with
 - [breeze](https://breezeunb.locker) (owner)
 - [cherri](https://cherrion.top/) (founder/ex-owner)
