@@ -18,7 +18,8 @@ fullstack developer and web porter. i've probably helped with one of your favori
 - [chillzone](https://chillzone.dev)
 
 ## my apis/libs
-- [x8rr/abhi](https://github.com/x8rr/abhi) - advanced bot/scraper/filter detection and blocking
+- [x8rr/dynamo](https://github.com/x8rr/dynamo) - experimental lightweight proxy engine with insane benchmarks
+- [x8rr/abhi](https://github.com/x8rr/abhi) - advanced and configurable bot/scraper/filter protection (ddos protection coming soon)
 - [x8rr/goose.ai](https://github.com/x8rr/goose.ai) - free ai
 - [x8rr/webblox-built](https://github.com/x8rr/webblox-built) - roblox in the browser (built)
 - [x8rr/webblox](https://github.com/x8rr/webblox) - roblox in the browser (prompt)
