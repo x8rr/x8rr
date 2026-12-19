@@ -1,13 +1,12 @@
 # [x8r](https://x8r.dev)
 fullstack developer and web porter. i've probably helped with one of your favorite (unblocker) sites!
 
-# !! NEW REPO DROP !! [cherri-v3](https://github.com/x8rr/cherri-v3)
+# !! NEW REPO DROP !! [dynamo](https://github.com/x8rr/dynamo)
 
 ## projects i own/help with
-- [breeze](https://breezeunb.locker) (owner)
-- [cherri](https://cherrion.top/) (founder/ex-owner)
+- [prismarine (formerly breeze)](https://breezeunb.locker) (owner)
+- [cherri](https://github.com/x8rr/cherri-v3) (ex founder/owner)
 - [gmshelf](https://github.com/gmshelf) (owner)
-- [fern](https://fern.best/) (helper)
 - [lucide](https://cdn.jsdelivr.net/gh/lucideproxy/svg/index.svg)
 - [quasar](https://visaliainvitational.com/)
 - [vortex](https://vtx.chat)
