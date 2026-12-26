@@ -19,7 +19,7 @@ fullstack developer and web porter. i've probably helped with one of your favori
 
 ## my apis/libs
 - [astrine-works/dynamo](https://github.com/astrine-works/dynamo) - experimental lightweight proxy engine with insane benchmarks
-- [astrine-works/abhi](https://github.com/astrine-works/abhi) - advanced and configurable bot/scraper/filter protection (ddos protection coming soon)
+- [astrine-works/abhi](https://github.com/astrine-works/abhi) - advanced and configurable bot/scraper/filter/ddos protection
 - [x8rr/goose.ai](https://github.com/x8rr/goose.ai) - free ai
 - [x8rr/webblox-built](https://github.com/x8rr/webblox-built) - roblox in the browser (built)
 - [x8rr/webblox](https://github.com/x8rr/webblox) - roblox in the browser (prompt)
