@@ -1,8 +1,6 @@
 # [x8r](https://x8r.dev)
 fullstack developer and web porter. i've probably helped with one of your favorite (unblocker) sites!
 
-# !! NEW REPO DROP !! [dynamo](https://github.com/x8rr/dynamo)
-
 ## projects i own/help with
 - [prismarine (formerly breeze)](https://breezeunb.locker) (owner)
 - [cherri](https://github.com/x8rr/cherri-v3) (ex founder/owner)
