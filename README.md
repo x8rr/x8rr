@@ -21,7 +21,7 @@ fullstack developer and web porter. i've probably helped with one of your favori
 - [x8rr/goose.ai](https://github.com/x8rr/goose.ai) - free ai
 - [x8rr/webblox-built](https://github.com/x8rr/webblox-built) - roblox in the browser (built)
 - [x8rr/webblox](https://github.com/x8rr/webblox) - roblox in the browser (prompt)
-- [x8rr/stratus-api](https://github.com/x8rr/nimbus-api) - cloud gaming api
+- [x8rr/nimbus-api](https://github.com/x8rr/nimbus-api) - cloud gaming api
 - [x8rr/manga](https://github.com/x8rr/manga) - manga api
 - [x8rr/movies](https://github.com/x8rr/movies) - movies/tv/anime api
 - [x8rr/music](https://github.com/x8rr/music) - music api
